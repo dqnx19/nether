@@ -4,13 +4,13 @@ import * as App from "https://web-ui.nether.click/components/js/app.js"
 import * as Header from "https://web-ui.nether.click/components/js/header.js"
 import * as Main from "https://web-ui.nether.click/components/js/main.js"
 import * as Footer from "https://web-ui.nether.click/components/js/footer.js"
-import * as Headings from "https://web-ui.nether.click/components/js/headings.js"
+import * as Heading from "https://web-ui.nether.click/components/js/Heading.js"
 
 App.useStyles();
 Header.useStyles();
 Main.useStyles();
 Footer.useStyles();
-Headings.useStyles();
+Heading.useStyles();
 
 App.create({
     theme: "dark",
@@ -56,11 +56,11 @@ function showHome() {
         content: ""
     })
 
-    Headings.create({
+    /*Heading.create({
         level: 1,
         content: "Nether",
         parent: "main"
-    })
+    })*/
 }
 
 showHome();
