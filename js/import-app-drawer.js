@@ -1,7 +1,7 @@
-import * as appDrawer from "https://web-ui.nether.click/components/js/app-drawer.js"
+import * as AppDrawer from "https://web-ui.nether.click/components/js/AppDrawer.js"
 
 export async function setAppDrawerContent() {
-    appDrawer.useStyles();
+    AppDrawer.useStyles();
 
     const projects = [
         {
@@ -31,7 +31,7 @@ export async function setAppDrawerContent() {
         }
     ];
 
-    appDrawer.create({
+    AppDrawer.create({
         parent: "header",
         apps: projects
     });
