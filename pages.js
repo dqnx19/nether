@@ -1,9 +1,9 @@
 import * as vorxel from "https://vorxel.nether.click/vorxel/vorxel.js"
 
-import * as App from "https://web-ui.nether.click/components/js/app.js"
-import * as Header from "https://web-ui.nether.click/components/js/header.js"
-import * as Main from "https://web-ui.nether.click/components/js/main.js"
-import * as Footer from "https://web-ui.nether.click/components/js/footer.js"
+import * as App from "https://web-ui.nether.click/components/js/App.js"
+import * as Header from "https://web-ui.nether.click/components/js/Header.js"
+import * as Main from "https://web-ui.nether.click/components/js/Main.js"
+import * as Footer from "https://web-ui.nether.click/components/js/Footer.js"
 import * as Heading from "https://web-ui.nether.click/components/js/Heading.js"
 
 App.useStyles();
@@ -40,7 +40,7 @@ setAppDrawerContent();
 await vorxel.setHTML({
     selector: "footer",
     content: `
-        <button onclick="showHome()">
+        <button class="screen" onclick="showHome()">
             <img src="img/icons/favicon.svg" alt="Nether (nether.click) Logo">
         </button>
     `
