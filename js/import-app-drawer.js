@@ -20,6 +20,11 @@ export async function setAppDrawerContent() {
             icon: "https://vorxel.nether.click/img/icons/favicon.png"
         },
         {
+            name: "Nether Matheo",
+            link: "https://matheo.nether.click",
+            icon: "https://matheo.nether.click/img/icons/favicon.svg"
+        },
+        {
             name: "NRT",
             link: "https://nrt.nether.click",
             icon: "https://nrt.nether.click/img/icons/logo.svg"
