@@ -17,7 +17,7 @@ export async function setAppDrawerContent() {
         {
             name: "Nether Vorxel",
             link: "https://vorxel.nether.click",
-            icon: "https://vorxel.nether.click/img/icons/favicon.png"
+            icon: "https://vorxel.nether.click/img/icons/favicon.svg"
         },
         {
             name: "Nether Matheo",
