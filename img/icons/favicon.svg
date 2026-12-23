@@ -1,59 +1,82 @@
-<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
   <defs>
-    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
-      <stop offset="0%" stop-color="#2a0000"/>
-      <stop offset="100%" stop-color="#050000"/>
-    </radialGradient>
-
-    <linearGradient id="fire" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ff7a00"/>
-      <stop offset="50%" stop-color="#ff2a00"/>
-      <stop offset="100%" stop-color="#6a0000"/>
+    <linearGradient id="paint0_linear_604_4116" x1="-.4203" x2="20.82" y1="52.02" y2="35.91" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0897FA" offset="0"/>
+      <stop stop-color="#0571F7" offset=".349"/>
+      <stop stop-color="#0434D1" offset=".7188"/>
+      <stop stop-color="#03228D" offset="1"/>
     </linearGradient>
-
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <linearGradient id="paint1_linear_604_4116" x1="51.15" x2="71.71" y1="28.35" y2="48.45" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#351498" offset="0"/>
+      <stop stop-color="#240676" offset=".474"/>
+      <stop stop-color="#1D0163" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_604_4116" x1="17.37" x2="62.86" y1="13.55" y2="68.14" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10D2FA" offset="0"/>
+      <stop stop-color="#119EFC" offset=".1667"/>
+      <stop stop-color="#256BFC" offset=".4062"/>
+      <stop stop-color="#5A4DFC" offset=".6458"/>
+      <stop stop-color="#9034FA" offset=".8281"/>
+      <stop stop-color="#AB11F0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear_604_4116" x1="61.4" x2="79.91" y1="14.67" y2="50.3" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8D62F9" offset="0"/>
+      <stop stop-color="#7E32F8" offset=".2344"/>
+      <stop stop-color="#8D27F6" offset=".5156"/>
+      <stop stop-color="#8A27F0" offset=".7656"/>
+      <stop stop-color="#6415B8" offset="1"/>
+    </linearGradient>
+    <radialGradient id="paint4_radial_604_4116" cx="0" cy="0" r="1" gradientTransform="matrix(17.21 12.7 -4.296 5.822 143.5 78.18)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".65" offset="0"/>
+      <stop stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="paint5_radial_604_4116" cx="0" cy="0" r="1" gradientTransform="matrix(18.86 16.56 -3.465 3.945 55.13 153.2)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".8" offset="0"/>
+      <stop stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="paint6_radial_604_4116" cx="0" cy="0" r="1" gradientTransform="matrix(17.47 -11.06 3.11 4.913 458.2 78.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".65" offset="0"/>
+      <stop stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="paint7_radial_604_4116" cx="0" cy="0" r="1" gradientTransform="matrix(15.24 14.11 -3.584 3.872 355 152.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".65" offset="0"/>
+      <stop stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="paint8_radial_604_4116" cx="0" cy="0" r="1" gradientTransform="matrix(32.36 24.28 -4.695 6.259 450.5 350.9)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".8" offset="0"/>
+      <stop stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="paint9_radial_604_4116" cx="0" cy="0" r="1" gradientTransform="matrix(36.82 34.85 -4.103 4.336 312.4 388.7)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".5" offset="0"/>
+      <stop stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <radialGradient id="paint10_radial_604_4116" cx="0" cy="0" r="1" gradientTransform="matrix(38.06 36.41 -4.283 4.477 236.3 168)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".65" offset="0"/>
+      <stop stop-color="#fff" stop-opacity="0" offset="1"/>
+    </radialGradient>
+    <linearGradient id="paint11_linear_604_4116" x1="2.584" x2="4.334" y1="44.95" y2="44.95" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".3" offset="0"/>
+      <stop stop-color="#fff" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint12_linear_604_4116" x1="77.53" x2="78.89" y1="35.41" y2="35.41" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity="0" offset="0"/>
+      <stop stop-color="#fff" stop-opacity=".3" offset="1"/>
+    </linearGradient>
   </defs>
-
-  <!-- background -->
-  <circle cx="256" cy="256" r="250" fill="url(#bg)"/>
-
-  <!-- outer ring -->
-  <circle cx="256" cy="256" r="200" fill="none" stroke="url(#fire)" stroke-width="10" opacity="0.8"/>
-
-  <!-- central symbol: Nether portal rune (geometric) -->
-  <g filter="url(#glow)" fill="url(#fire)">
-
-    <!-- vertical core -->
-    <rect x="236" y="120" width="40" height="280" rx="10"/>
-
-    <!-- top spike -->
-    <path d="M256 80 L290 140 L222 140 Z"/>
-
-    <!-- bottom spike -->
-    <path d="M256 432 L290 372 L222 372 Z"/>
-
-    <!-- side shards -->
-    <path d="M120 256 L200 220 L200 292 Z"/>
-    <path d="M392 256 L312 220 L312 292 Z"/>
-
-  </g>
-
-  <!-- inner dark cut for depth -->
-  <rect x="248" y="140" width="16" height="232" fill="#0a0000" opacity="0.9"/>
-
-  <!-- sparks -->
-  <g fill="#ff4a00" opacity="0.8">
-    <circle cx="150" cy="180" r="2.5"/>
-    <circle cx="360" cy="170" r="2"/>
-    <circle cx="340" cy="340" r="3"/>
-    <circle cx="170" cy="360" r="2"/>
-  </g>
-
+  <path d="m6.912 170.9v225.8c0 21.06 20.03 30.78 34.18 22.59 26.69-16.45 69.12-44.67 90.94-59.07 9.344-6.208 14.4-14.78 14.4-26.56v-90.82l-81.09-85.06c-29.31-20.86-58.43-10.11-58.43 13.12z" fill="url(#paint0_linear_604_4116)"/>
+  <path d="m327.4 164.8v65.86l124.5 116 10.5 9.088c23.23 21.7 41.6 12.86 41.6-7.04v-231.2c0-12.29-5.824-21.76-14.72-28.54-16.7-13.5-36.03-21.57-54.91-11.01-28.74 18.24-71.36 47.04-92.54 61.38-10.05 6.912-14.46 15.17-14.46 25.41z" fill="url(#paint1_linear_604_4116)"/>
+  <path d="m18.75 146c-8.32 6.144-11.84 13.57-11.84 24.9 2.368-21.06 23.55-27.14 48.77-8.384 89.02 77.5 242.6 225 290.8 268.9 7.552 6.848 15.81 9.28 22.4 9.408 6.208 0.064 12.93-2.496 19.26-6.016 31.87-19.07 77.82-45.89 102.2-60.03 9.536-5.44 13.63-14.72 13.63-25.98-2.304 18.56-17.09 24.96-37.25 8.832-102.7-93.06-251.6-239.5-299.9-275.6-15.04-12.1-30.98-12.93-45.44-4.672-33.09 21.18-77.57 52.1-102.7 68.74z" fill="url(#paint2_linear_604_4116)"/>
+  <path d="m434.4 78.02c-28.74 18.24-71.36 47.04-92.54 61.38-10.05 6.912-14.46 15.17-14.46 25.41 2.176-10.62 9.6-14.98 18.18-9.6 29.82 26.69 74.43 70.34 97.22 93.12 6.016 6.016 8.512 12.8 8.512 21.76v73.79l15.49 13.7c21.82 17.86 36.42 9.408 37.25-8.832v-231.2c0-12.29-5.824-21.76-14.72-28.54-16.7-14.27-36.22-20.67-54.91-11.01z" fill="url(#paint3_linear_604_4116)"/>
+  <path d="m134 73.22c-34.88 20.86-85.44 55.49-105.5 71.87 5.824-1.024 15.1 0.448 23.49 4.224l107.5-69.25c-7.872-5.952-16.83-7.936-25.41-6.848z" fill="url(#paint4_radial_604_4116)" opacity=".8"/>
+  <path d="m31.17 145.6c11.14 1.344 23.3 6.848 33.79 15.36l19.2 17.6 5.376-3.904-24.45-20.35c-11.26-7.232-23.62-10.05-33.92-8.704z" fill="url(#paint5_radial_604_4116)" opacity=".7"/>
+  <path d="m439.7 76.67c-32.32 20.54-78.4 52.93-96.96 68.93 4.288 0.128 8.768 2.176 12.61 4.864l116.4-67.14c-10.56-7.936-21.44-9.664-32-6.656z" fill="url(#paint6_radial_604_4116)" opacity=".7"/>
+  <path d="m341.8 146c-2.24 1.216-4.48 3.328-5.568 5.312 4.416 0.128 10.11 2.752 14.27 6.144l9.408-2.432c-5.312-5.248-12.16-9.152-18.11-9.024z" fill="url(#paint7_radial_604_4116)" opacity=".6"/>
+  <path d="m397.6 301.4-3.456 3.776 57.22 51.46c17.22 15.1 32.45 17.79 41.09 14.21-8.512-0.064-19.26-5.184-28.61-13.06l-66.24-56.38z" fill="url(#paint8_radial_604_4116)" opacity=".8"/>
+  <path d="m138.5 230.3-3.328 3.52 210.2 193.1c6.08 6.144 12.03 9.856 17.34 11.2l2.24-3.264-226.5-204.5z" fill="url(#paint9_radial_604_4116)" opacity=".7"/>
+  <path d="m168 83.01-3.264 3.264 162.9 152.2 5.312-4.928-164.9-150.5z" fill="url(#paint10_radial_604_4116)" opacity=".8"/>
+  <path d="m11.39 169.4v227c0 11.84 5.76 19.33 12.74 21.63l3.264-263.7c-8 0.256-14.27 6.464-16 15.1z" fill="url(#paint11_linear_604_4116)" opacity=".6"/>
+  <path d="m492 95.36 3.264 256.3c4.928 0 7.872-4.032 8.384-6.784v-226.1c0-10.3-4.864-18.11-11.65-23.36z" fill="url(#paint12_linear_604_4116)" opacity=".6"/>
+  <path d="m144.7 242.8v90.94c0 9.984-3.712 18.05-8.768 22.46l4.544-112.5 4.224-0.896z" fill="#81B8FF" opacity=".2"/>
+  <path d="m327.8 230v-65.15c0-9.536 3.968-17.28 10.05-20.1l-0.704 9.664c-5.056 0.832-6.976 6.144-6.976 12.16v64.7l-2.368-1.28z" fill="#7134D6" opacity=".2"/>
 </svg>
