@@ -14,7 +14,8 @@ Heading.useStyles();
 
 App.create({
     theme: "dark",
-    lang: "en"
+    lang: "en",
+    font: "fredoka"
 })
 
 await vorxel.setFavicon({ url: "img/icons/favicon.svg" });
