@@ -30,6 +30,11 @@ export async function setAppDrawerContent() {
             icon: "https://globium.nether.click/img/icons/favicon.svg"
         },
         {
+            name: "Nether Filespace",
+            link: "https://filespace.nether.click",
+            icon: "https://filespace.nether.click/img/icons/favicon.svg"
+        },
+        {
             name: "NRT",
             link: "https://nrt.nether.click",
             icon: "https://nrt.nether.click/img/icons/logo.svg"
