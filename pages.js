@@ -20,32 +20,23 @@ App.create({
 
 await vorxel.setFavicon({ url: "img/icons/favicon.svg" });
 
-await vorxel.createElement({
-    element: "header",
-    parent: App.getAppRoot()
-});
+Header.create({
+    logo: "img/icons/favicon.svg"
+})
 
-await vorxel.createElement({
-    element: "main",
-    parent: App.getAppRoot()
-});
+Main.create({});
 
-await vorxel.createElement({
-    element: "footer",
-    parent: App.getAppRoot()
-});
+Footer.create({
+    screens: [
+        {
+            image: "img/icons/favicon.svg",
+            onclick: () => { showHome() }
+        }
+    ]
+})
 
 import { setAppDrawerContent } from "./js/import-app-drawer.js"
 setAppDrawerContent();
-
-await vorxel.setHTML({
-    selector: "footer",
-    content: `
-        <button class="screen" onclick="showHome()">
-            <img src="img/icons/favicon.svg" alt="Nether (nether.click) Logo">
-        </button>
-    `
-})
 
 window.showHome = showHome
 
