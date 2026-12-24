@@ -10,9 +10,9 @@ export async function setAppDrawerContent() {
             icon: "https://nether.click/img/icons/favicon.svg"
         },
         {
-            name: "Nether Web UI",
-            link: "https://web-ui.nether.click",
-            icon: "https://web-ui.nether.click/img/icons/favicon.svg"
+            name: "Nether ResolvedUI",
+            link: "https://resolvedui.nether.click",
+            icon: "https://resolvedui.nether.click/img/icons/favicon.svg"
         },
         {
             name: "Nether Vorxel",
