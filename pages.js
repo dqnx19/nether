@@ -1,10 +1,10 @@
 import * as vorxel from "https://vorxel.nether.click/vorxel/vorxel.js"
 
-import * as App from "https://web-ui.nether.click/components/js/App.js"
-import * as Header from "https://web-ui.nether.click/components/js/Header.js"
-import * as Main from "https://web-ui.nether.click/components/js/Main.js"
-import * as Footer from "https://web-ui.nether.click/components/js/Footer.js"
-import * as Heading from "https://web-ui.nether.click/components/js/Heading.js"
+import * as App from "https://resolvedui.nether.click/components/js/App.js"
+import * as Header from "https://resolvedui.nether.click/components/js/Header.js"
+import * as Main from "https://resolvedui.nether.click/components/js/Main.js"
+import * as Footer from "https://resolvedui.nether.click/components/js/Footer.js"
+import * as Heading from "https://resolvedui.nether.click/components/js/Heading.js"
 
 App.useStyles();
 Header.useStyles();
