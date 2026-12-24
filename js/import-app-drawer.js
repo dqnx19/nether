@@ -1,4 +1,4 @@
-import * as AppDrawer from "https://web-ui.nether.click/components/js/AppDrawer.js"
+import * as AppDrawer from "https://resolvedui.nether.click/components/js/AppDrawer.js"
 
 export async function setAppDrawerContent() {
     AppDrawer.useStyles();
