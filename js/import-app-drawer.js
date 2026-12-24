@@ -25,6 +25,11 @@ export async function setAppDrawerContent() {
             icon: "https://matheo.nether.click/img/icons/favicon.svg"
         },
         {
+            name: "Nether Globium",
+            link: "https://globium.nether.click",
+            icon: "https://globium.nether.click/img/icons/favicon.svg"
+        },
+        {
             name: "NRT",
             link: "https://nrt.nether.click",
             icon: "https://nrt.nether.click/img/icons/logo.svg"
